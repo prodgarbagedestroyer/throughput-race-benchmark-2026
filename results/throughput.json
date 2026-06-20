@@ -1,0 +1,23 @@
+{
+  "benchmark_tool": "wrk",
+  "benchmark_tool_version": "4.2.0",
+  "machine": "Apple M4, 24 GB RAM, macOS 26.5.1",
+  "results": [
+    { "runtime": "node", "concurrency": 10, "rps": 58811.57 },
+    { "runtime": "node", "concurrency": 100, "rps": 55325.28 },
+    { "runtime": "node", "concurrency": 500, "rps": 48724.96 },
+    { "runtime": "node", "concurrency": 1000, "rps": 47348.26 },
+    { "runtime": "python", "concurrency": 10, "rps": 10423.61 },
+    { "runtime": "python", "concurrency": 100, "rps": 5235.66 },
+    { "runtime": "python", "concurrency": 500, "rps": 120.85 },
+    { "runtime": "python", "concurrency": 1000, "rps": 5522.11 },
+    { "runtime": "go", "concurrency": 10, "rps": 73062.40 },
+    { "runtime": "go", "concurrency": 100, "rps": 84959.69 },
+    { "runtime": "go", "concurrency": 500, "rps": 71765.58 },
+    { "runtime": "go", "concurrency": 1000, "rps": 68160.91 },
+    { "runtime": "rust", "concurrency": 10, "rps": 59295.32 },
+    { "runtime": "rust", "concurrency": 100, "rps": 59131.48 },
+    { "runtime": "rust", "concurrency": 500, "rps": 58571.38 },
+    { "runtime": "rust", "concurrency": 1000, "rps": 59994.55 }
+  ]
+}
